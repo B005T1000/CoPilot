@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Social Post Component</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <section class="debug-panel">
+        <div class="debug-controls">
+          <span id="post-count">Posts: 0</span>
+          <button id="refresh-posts" type="button">Refresh</button>
+          <button id="show-storage" type="button">Show storage</button>
+        </div>
+        <pre id="storage-output" class="storage-output" style="display:none"></pre>
+      </section>
+
+      <section class="create-post">
+        <form id="create-post-form">
+          <input id="post-author" type="text" placeholder="Your name (optional)" aria-label="Author name">
+          <textarea id="post-text" rows="3" placeholder="What's on your mind?" aria-label="Post text"></textarea>
+          <div class="create-actions">
+            <button type="submit">Post</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="posts" class="posts">
+        <!-- posts will be rendered here -->
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
